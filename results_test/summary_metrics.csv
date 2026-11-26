@@ -1,0 +1,4 @@
+approach,test_accuracy,test_macro_f1,trainable_parameters,training_or_extraction_seconds,selected_epoch,train_accuracy_eval_transform,train_macro_f1_eval_transform,selected_C,validation_macro_f1,feature_dimensions
+full_finetuning,0.6257835922594712,0.6088481340275369,1555781,191.50449089999893,1.0,0.7286005434782609,0.721258540216915,,,
+classifier_head,0.807304442627419,0.8008773417736231,628773,83.0859246,1.0,0.8787364130434783,0.8772007011043372,,,
+frozen_features_rbf_svm,0.8574543472335786,0.855567231742908,0,118.85015630000271,,1.0,1.0,10.0,0.8860749331391222,576.0

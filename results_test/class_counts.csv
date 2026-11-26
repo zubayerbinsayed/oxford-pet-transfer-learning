@@ -1,0 +1,112 @@
+split,class_id,breed,images
+train,0,Abyssinian,80
+train,1,American Bulldog,80
+train,2,American Pit Bull Terrier,80
+train,3,Basset Hound,80
+train,4,Beagle,80
+train,5,Bengal,80
+train,6,Birman,80
+train,7,Bombay,77
+train,8,Boxer,80
+train,9,British Shorthair,80
+train,10,Chihuahua,80
+train,11,Egyptian Mau,74
+train,12,English Cocker Spaniel,77
+train,13,English Setter,80
+train,14,German Shorthaired,80
+train,15,Great Pyrenees,80
+train,16,Havanese,80
+train,17,Japanese Chin,80
+train,18,Keeshond,80
+train,19,Leonberger,80
+train,20,Maine Coon,80
+train,21,Miniature Pinscher,80
+train,22,Newfoundland,77
+train,23,Persian,80
+train,24,Pomeranian,80
+train,25,Pug,80
+train,26,Ragdoll,80
+train,27,Russian Blue,80
+train,28,Saint Bernard,80
+train,29,Samoyed,80
+train,30,Scottish Terrier,80
+train,31,Shiba Inu,80
+train,32,Siamese,79
+train,33,Sphynx,80
+train,34,Staffordshire Bull Terrier,80
+train,35,Wheaten Terrier,80
+train,36,Yorkshire Terrier,80
+validation,0,Abyssinian,20
+validation,1,American Bulldog,20
+validation,2,American Pit Bull Terrier,20
+validation,3,Basset Hound,20
+validation,4,Beagle,20
+validation,5,Bengal,20
+validation,6,Birman,20
+validation,7,Bombay,19
+validation,8,Boxer,20
+validation,9,British Shorthair,20
+validation,10,Chihuahua,20
+validation,11,Egyptian Mau,19
+validation,12,English Cocker Spaniel,19
+validation,13,English Setter,20
+validation,14,German Shorthaired,20
+validation,15,Great Pyrenees,20
+validation,16,Havanese,20
+validation,17,Japanese Chin,20
+validation,18,Keeshond,20
+validation,19,Leonberger,20
+validation,20,Maine Coon,20
+validation,21,Miniature Pinscher,20
+validation,22,Newfoundland,19
+validation,23,Persian,20
+validation,24,Pomeranian,20
+validation,25,Pug,20
+validation,26,Ragdoll,20
+validation,27,Russian Blue,20
+validation,28,Saint Bernard,20
+validation,29,Samoyed,20
+validation,30,Scottish Terrier,20
+validation,31,Shiba Inu,20
+validation,32,Siamese,20
+validation,33,Sphynx,20
+validation,34,Staffordshire Bull Terrier,20
+validation,35,Wheaten Terrier,20
+validation,36,Yorkshire Terrier,20
+test,0,Abyssinian,98
+test,1,American Bulldog,100
+test,2,American Pit Bull Terrier,100
+test,3,Basset Hound,100
+test,4,Beagle,100
+test,5,Bengal,100
+test,6,Birman,100
+test,7,Bombay,88
+test,8,Boxer,99
+test,9,British Shorthair,100
+test,10,Chihuahua,100
+test,11,Egyptian Mau,97
+test,12,English Cocker Spaniel,100
+test,13,English Setter,100
+test,14,German Shorthaired,100
+test,15,Great Pyrenees,100
+test,16,Havanese,100
+test,17,Japanese Chin,100
+test,18,Keeshond,99
+test,19,Leonberger,100
+test,20,Maine Coon,100
+test,21,Miniature Pinscher,100
+test,22,Newfoundland,100
+test,23,Persian,100
+test,24,Pomeranian,100
+test,25,Pug,100
+test,26,Ragdoll,100
+test,27,Russian Blue,100
+test,28,Saint Bernard,100
+test,29,Samoyed,100
+test,30,Scottish Terrier,99
+test,31,Shiba Inu,100
+test,32,Siamese,100
+test,33,Sphynx,100
+test,34,Staffordshire Bull Terrier,89
+test,35,Wheaten Terrier,100
+test,36,Yorkshire Terrier,100

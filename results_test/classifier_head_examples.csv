@@ -1,0 +1,21 @@
+type,true,predicted
+correct,Abyssinian,Abyssinian
+correct,Abyssinian,Abyssinian
+correct,Abyssinian,Abyssinian
+correct,Abyssinian,Abyssinian
+correct,Abyssinian,Abyssinian
+correct,Abyssinian,Abyssinian
+correct,Abyssinian,Abyssinian
+correct,Abyssinian,Abyssinian
+incorrect,Abyssinian,Chihuahua
+incorrect,Abyssinian,Chihuahua
+incorrect,Abyssinian,Siamese
+incorrect,Abyssinian,Yorkshire Terrier
+incorrect,Abyssinian,Birman
+incorrect,Abyssinian,Russian Blue
+incorrect,Abyssinian,Chihuahua
+incorrect,Abyssinian,Sphynx
+incorrect,Abyssinian,Russian Blue
+incorrect,Abyssinian,Wheaten Terrier
+incorrect,Abyssinian,Ragdoll
+incorrect,Abyssinian,Egyptian Mau

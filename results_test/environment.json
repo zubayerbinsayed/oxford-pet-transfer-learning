@@ -1,0 +1,12 @@
+{
+  "python": "3.10.5",
+  "pytorch": "2.14.1+cpu",
+  "torchvision": "0.29.2+cpu",
+  "numpy": "2.2.6",
+  "scikit_learn": "1.7.2",
+  "device": "cpu",
+  "seed": 42,
+  "deterministic_algorithms": "enabled, warn_only=True",
+  "epochs_max": 1,
+  "batch_size": 8
+}
